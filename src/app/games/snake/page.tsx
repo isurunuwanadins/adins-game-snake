@@ -1117,3 +1117,5 @@ export default function NokiaSnakeCollection() {
     );
   }
 }
+
+// Copyright (c) 2026 Isuru Sameera (https://adins.lk)
